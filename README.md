@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/gyanranjan17/LeetCode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/gyanranjan17/LeetCode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/gyanranjan17/LeetCode/tree/master/0051-n-queens) |
+| [0239-sliding-window-maximum](https://github.com/gyanranjan17/LeetCode-and-GfG/tree/master/0239-sliding-window-maximum) |
 | [0539-minimum-time-difference](https://github.com/gyanranjan17/LeetCode/tree/master/0539-minimum-time-difference) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/gyanranjan17/LeetCode/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [1803-average-waiting-time](https://github.com/gyanranjan17/LeetCode/tree/master/1803-average-waiting-time) |
@@ -93,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/gyanranjan17/LeetCode-and-GfG/tree/master/0239-sliding-window-maximum) |
 | [2054-the-number-of-the-smallest-unoccupied-chair](https://github.com/gyanranjan17/LeetCode/tree/master/2054-the-number-of-the-smallest-unoccupied-chair) |
 ## Two Pointers
 |  |
@@ -122,15 +124,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/gyanranjan17/LeetCode-and-GfG/tree/master/0239-sliding-window-maximum) |
 | [2527-count-subarrays-with-fixed-bounds](https://github.com/gyanranjan17/LeetCode/tree/master/2527-count-subarrays-with-fixed-bounds) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/gyanranjan17/LeetCode/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/gyanranjan17/LeetCode-and-GfG/tree/master/0239-sliding-window-maximum) |
 | [2527-count-subarrays-with-fixed-bounds](https://github.com/gyanranjan17/LeetCode/tree/master/2527-count-subarrays-with-fixed-bounds) |
 ## Monotonic Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/gyanranjan17/LeetCode-and-GfG/tree/master/0239-sliding-window-maximum) |
 | [2527-count-subarrays-with-fixed-bounds](https://github.com/gyanranjan17/LeetCode/tree/master/2527-count-subarrays-with-fixed-bounds) |
 ## Matrix
 |  |
@@ -138,4 +143,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/gyanranjan17/LeetCode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/gyanranjan17/LeetCode/tree/master/0037-sudoku-solver) |
 | [3461-find-the-minimum-area-to-cover-all-ones-i](https://github.com/gyanranjan17/LeetCode/tree/master/3461-find-the-minimum-area-to-cover-all-ones-i) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/gyanranjan17/LeetCode-and-GfG/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
